@@ -1,0 +1,82 @@
+/* ==========================================================================
+   01-BASE / VARIABLES — Design Tokens & Theme System
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces (Executive Obsidian Dark) */
+  --bg-primary: #060911;
+  --bg-secondary: #0b101d;
+  --bg-elevated: rgba(15, 22, 39, 0.78);
+  --bg-card: rgba(16, 23, 41, 0.88);
+  --bg-card-back: rgba(11, 17, 32, 0.96);
+  --bg-glass: rgba(255, 255, 255, 0.035);
+  --bg-glass-hover: rgba(255, 255, 255, 0.07);
+
+  /* Typography Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #a8b4c9;
+  --text-muted: #6e7d97;
+
+  /* Brand & Accent Palette */
+  --accent-primary: #38bdf8;     /* Flutter Sky Cyan */
+  --accent-secondary: #818cf8;   /* Electric Indigo */
+  --accent-tertiary: #10b981;    /* Live Production Emerald */
+  --accent-warm: #f59e0b;        /* Highlight Amber */
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #6366f1 55%, #a855f7 100%);
+  --accent-glow: rgba(56, 189, 248, 0.25);
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-strong: rgba(56, 189, 248, 0.35);
+
+  /* Shadows */
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 14px 40px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 28px 70px rgba(0, 0, 0, 0.58);
+  --shadow-glow: 0 0 45px rgba(56, 189, 248, 0.16);
+
+  /* Typography */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --container-max: 1220px;
+  --nav-height: 76px;
+
+  /* Easing Curves */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Optional Light Theme for Recruiter Readability */
+[data-theme="light"] {
+  --bg-primary: #f6f8fc;
+  --bg-secondary: #eef2f8;
+  --bg-elevated: rgba(255, 255, 255, 0.88);
+  --bg-card: rgba(255, 255, 255, 0.94);
+  --bg-card-back: #ffffff;
+  --bg-glass: rgba(15, 23, 42, 0.035);
+  --bg-glass-hover: rgba(15, 23, 42, 0.07);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --accent-primary: #0284c7;
+  --accent-secondary: #4f46e5;
+  --accent-tertiary: #059669;
+  --accent-glow: rgba(2, 132, 199, 0.18);
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(2, 132, 199, 0.38);
+
+  --shadow-sm: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 14px 36px rgba(15, 23, 42, 0.09);
+  --shadow-lg: 0 28px 60px rgba(15, 23, 42, 0.12);
+  --shadow-glow: 0 0 40px rgba(2, 132, 199, 0.12);
+}

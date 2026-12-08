@@ -1,0 +1,74 @@
+/* ==========================================================================
+   02-LAYOUT / GRID — Containers, Ambient Background & Section Rhythm
+   ========================================================================== */
+
+.container {
+  width: min(var(--container-max), 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  position: relative;
+}
+
+.section-alt {
+  background: linear-gradient(180deg, transparent 0%, rgba(56, 189, 248, 0.025) 50%, transparent 100%);
+}
+
+/* Subtle architectural grid & ambient glow behind page */
+.ambient-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ambient-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 25%, #000 35%, transparent 100%);
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  opacity: 0.45;
+  will-change: transform;
+}
+
+.orb-1 {
+  width: 520px;
+  height: 520px;
+  top: -140px;
+  left: -100px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.34), transparent 70%);
+}
+
+.orb-2 {
+  width: 560px;
+  height: 560px;
+  top: 22%;
+  right: -180px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.28), transparent 70%);
+}
+
+.orb-3 {
+  width: 440px;
+  height: 440px;
+  bottom: 5%;
+  left: 20%;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.16), transparent 70%);
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: calc(100% - 1.75rem);
+  }
+}

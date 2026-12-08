@@ -1,0 +1,38 @@
+/* ==========================================================================
+   04-ANIMATIONS / FLIP-CARDS — 3D Sheen, Perspective Depth & Tilt Polish
+   ========================================================================== */
+
+.project-card-slot {
+  transform-style: preserve-3d;
+}
+
+.flip-face::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0) 40%,
+    rgba(56, 189, 248, 0.05) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+.project-card-slot:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 4px;
+  border-radius: var(--radius-lg);
+}
+
+/* Subtle stagger bounce on ecosystem pills */
+.eco-apps .pill {
+  transition: transform 0.25s var(--ease-spring), border-color 0.25s ease;
+}
+
+.eco-apps .pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
